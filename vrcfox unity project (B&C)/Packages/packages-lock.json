@@ -1,5 +1,11 @@
 {
   "dependencies": {
+    "com.nanochip.avatarlimbscaling": {
+      "version": "file:com.nanochip.avatarlimbscaling",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.strakacher21.animatorwizard": {
       "version": "https://github.com/strakacher21/AnimatorWizard.git",
       "depth": 0,
@@ -249,6 +255,24 @@
       "depth": 0,
       "source": "embedded",
       "dependencies": {}
+    },
+    "nadena.dev.modular-avatar": {
+      "version": "file:nadena.dev.modular-avatar",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "2.0.0"
+      }
+    },
+    "nadena.dev.ndmf": {
+      "version": "file:nadena.dev.ndmf",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.collections": "2.1.4",
+        "com.unity.mathematics": "1.2.6",
+        "com.unity.modules.animation": "1.0.0"
+      }
     },
     "vrchat.blackstartx.gesture-manager": {
       "version": "file:vrchat.blackstartx.gesture-manager",

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: menu Face Toggles
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: 05750a732cedb2a459d660dfeaf9b305, type: 2}
+  controls:
+  - name: <b><color=green>Other
+    icon: {fileID: 2800000, guid: cc1ae046696209440be56c746458790b, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 34e8d58642764cecab3bb0fc91691441, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=red>Angry
+    icon: {fileID: 2800000, guid: 90341a6c95d57f749877e9bbd984e2b8, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 43410f04c11b4dd8a547a36bc0045f5b, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=purple>Gasp
+    icon: {fileID: 2800000, guid: 9e1f51a12d4110b489265b2380692f19, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 4b781fd558af44deaacc396e1fd3dfe0, type: 2}
+    subParameters: []
+    labels: []
+  - name: '<b><color=yellow>Happy '
+    icon: {fileID: 2800000, guid: ff0fbe5ed1c39cd4192dea0d2810faf5, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: e1e4218027f2412692eb21f6287f7a6f, type: 2}
+    subParameters: []
+    labels: []

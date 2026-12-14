@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: menu Top
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: 57914b58ffd326341b7c7251ee812f3f, type: 2}
+  controls:
+  - name: '<b><color=orange>Tail Control '
+    icon: {fileID: 2800000, guid: 25c0480fe355ea940abf1dd7e635f4c4, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 0418f533071e47f1a1f25cd5bcd4cbf8, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=white>Items
+    icon: {fileID: 2800000, guid: a06282136d558c54aa15d533f163ff59, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 7117fb1a956f3e540853258930d39996, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=purple>Prefs
+    icon: {fileID: 2800000, guid: c76354ac99b656848928547de182dff6, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: abc10482e6554771abe1d2a1e3ea7f9e, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=blue>Clothes
+    icon: {fileID: 2800000, guid: bc0f9556cf4205746ab23e3044d76fb0, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 77496e39db324fea8f168ce826dde210, type: 2}
+    subParameters: []
+    labels: []
+  - name: <b><color=green>Face Control
+    icon: {fileID: 2800000, guid: 743878a5117f92540bbee7831acd3530, type: 3}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 1de4b1b21c9a40289dff36024145dbb9, type: 2}
+    subParameters: []
+    labels: []

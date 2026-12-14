@@ -1,80 +1,113 @@
-{
-  "dependencies": {
-    "com.vrchat.core.vpm-resolver": {
-      "version": "0.1.29"
-    },
-    "dev.hai-vr.animator-as-code.v1": {
-      "version": "1.2.0"
-    },
-    "dev.hai-vr.animator-as-code.v1.vrchat": {
-      "version": "1.1.2"
-    },
-    "dev.hai-vr.animator-as-code.v1.vrchat-destructive-workflow": {
-      "version": "1.1.2"
-    },
-    "dev.vrlabs.av3manager": {
-      "version": "2.1.2"
-    },
-    "vrchat.blackstartx.gesture-manager": {
-      "version": "3.9.8"
-    },
-    "com.vrchat.avatars": {
-      "version": "3.10.3"
-    },
-    "gogoloco": {
-      "version": "1.8.6"
-    }
-  },
-  "locked": {
-    "com.vrchat.core.vpm-resolver": {
-      "version": "0.1.29",
-      "dependencies": {}
-    },
-    "dev.hai-vr.animator-as-code.v1": {
-      "version": "1.2.0",
-      "dependencies": {}
-    },
-    "dev.hai-vr.animator-as-code.v1.vrchat": {
-      "version": "1.1.2",
-      "dependencies": {
-        "dev.hai-vr.animator-as-code.v1": ">=1.1.0 <2.0.0-a",
-        "com.vrchat.avatars": ">=3.5.2 <999.0.0-a"
-      }
-    },
-    "dev.hai-vr.animator-as-code.v1.vrchat-destructive-workflow": {
-      "version": "1.1.2",
-      "dependencies": {
-        "dev.hai-vr.animator-as-code.v1": ">=1.1.0 <2.0.0-a",
-        "com.vrchat.avatars": ">=3.5.2 <999.0.0-a"
-      }
-    },
-    "dev.vrlabs.av3manager": {
-      "version": "2.1.2",
-      "dependencies": {
-        "com.vrchat.avatars": "3.2 - 3.10"
-      }
-    },
-    "vrchat.blackstartx.gesture-manager": {
-      "version": "3.9.8",
-      "dependencies": {
-        "com.vrchat.avatars": ">=3.5.2 < 3.11.X"
-      }
-    },
-    "com.vrchat.avatars": {
-      "version": "3.10.3",
-      "dependencies": {
-        "com.vrchat.base": "3.10.3"
-      }
-    },
-    "com.vrchat.base": {
-      "version": "3.10.3",
-      "dependencies": {}
-    },
-    "gogoloco": {
-      "version": "1.8.6",
-      "dependencies": {
-        "com.vrchat.avatars": ">=3.2.2"
-      }
-    }
-  }
+﻿{
+    "dependencies":  {
+                         "com.nanochip.avatarlimbscaling":  {
+                                                                "version":  "1.2.0"
+                                                            },
+                         "com.vrchat.avatars":  {
+                                                    "version":  "3.10.7"
+                                                },
+                         "com.vrchat.core.vpm-resolver":  {
+                                                              "version":  "0.1.29"
+                                                          },
+                         "dev.hai-vr.animator-as-code.v1":  {
+                                                                "version":  "1.2.0"
+                                                            },
+                         "dev.hai-vr.animator-as-code.v1.vrchat":  {
+                                                                       "version":  "1.1.2"
+                                                                   },
+                         "dev.hai-vr.animator-as-code.v1.vrchat-destructive-workflow":  {
+                                                                                            "version":  "1.1.2"
+                                                                                        },
+                         "dev.vrlabs.av3manager":  {
+                                                       "version":  "2.1.2"
+                                                   },
+                         "gogoloco":  {
+                                          "version":  "1.8.6"
+                                      },
+                         "nadena.dev.modular-avatar":  {
+                                                           "version":  "1.19.5"
+                                                       },
+                         "nadena.dev.ndmf":  {
+                                                 "version":  "1.15.3"
+                                             },
+                         "vrchat.blackstartx.gesture-manager":  {
+                                                                    "version":  "3.9.9"
+                                                                }
+                     },
+    "locked":  {
+                   "com.vrchat.core.vpm-resolver":  {
+                                                        "version":  "0.1.29",
+                                                        "dependencies":  {
+
+                                                                         }
+                                                    },
+                   "dev.hai-vr.animator-as-code.v1.vrchat":  {
+                                                                 "version":  "1.1.2",
+                                                                 "dependencies":  {
+                                                                                      "dev.hai-vr.animator-as-code.v1":  "\u003e=1.1.0 \u003c2.0.0-a",
+                                                                                      "com.vrchat.avatars":  "\u003e=3.5.2 \u003c999.0.0-a"
+                                                                                  }
+                                                             },
+                   "dev.hai-vr.animator-as-code.v1":  {
+                                                          "version":  "1.2.0",
+                                                          "dependencies":  {
+
+                                                                           }
+                                                      },
+                   "dev.hai-vr.animator-as-code.v1.vrchat-destructive-workflow":  {
+                                                                                      "version":  "1.1.2",
+                                                                                      "dependencies":  {
+                                                                                                           "dev.hai-vr.animator-as-code.v1":  "\u003e=1.1.0 \u003c2.0.0-a",
+                                                                                                           "com.vrchat.avatars":  "\u003e=3.5.2 \u003c999.0.0-a"
+                                                                                                       }
+                                                                                  },
+                   "dev.vrlabs.av3manager":  {
+                                                 "version":  "2.1.2",
+                                                 "dependencies":  {
+                                                                      "com.vrchat.avatars":  "3.2 - 3.10"
+                                                                  }
+                                             },
+                   "gogoloco":  {
+                                    "version":  "1.8.6",
+                                    "dependencies":  {
+                                                         "com.vrchat.avatars":  "\u003e=3.2.2"
+                                                     }
+                                },
+                   "com.nanochip.avatarlimbscaling":  {
+                                                          "version":  "1.2.0",
+                                                          "dependencies":  {
+                                                                               "com.vrchat.avatars":  "^3.x.x"
+                                                                           }
+                                                      },
+                   "vrchat.blackstartx.gesture-manager":  {
+                                                              "version":  "3.9.9",
+                                                              "dependencies":  {
+                                                                                   "com.vrchat.avatars":  "\u003e=3.10.4 \u003c 3.11.X"
+                                                                               }
+                                                          },
+                   "nadena.dev.ndmf":  {
+                                           "version":  "1.15.3",
+                                           "dependencies":  {
+
+                                                            }
+                                       },
+                   "nadena.dev.modular-avatar":  {
+                                                     "version":  "1.19.5",
+                                                     "dependencies":  {
+                                                                          "nadena.dev.ndmf":  "\u003e=1.15.0-beta.1 \u003c2.0.0-a"
+                                                                      }
+                                                 },
+                   "com.vrchat.avatars":  {
+                                              "version":  "3.10.7",
+                                              "dependencies":  {
+                                                                   "com.vrchat.base":  "3.10.7"
+                                                               }
+                                          },
+                   "com.vrchat.base":  {
+                                           "version":  "3.10.7",
+                                           "dependencies":  {
+
+                                                            }
+                                       }
+               }
 }
