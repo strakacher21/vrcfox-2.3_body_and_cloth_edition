@@ -19,7 +19,7 @@ I will also be grateful if you could indicate my and trev3d's authorship (if you
 ### [:arrow_forward:Link to the VRChat avatar](https://vrchat.com/home/avatar/avtr_433942b4-d25f-4add-ad34-75c0d20e4ae1)
 
 # Customization
-The project includes the **Blend 5.0** file itself and the **Unity 2022.3.22f1** project.
+The project includes the **Blend 5.3** file itself and the **Unity 2022.3.22f1** project.
 
 The easiest way to adjust the colors is to vertex paint rather than using a texture. This works well for solid colors, but is not suitable for fancy patterns. Your avatar file size will stay small and load quickly without texture files. If you prefer to use a texture, the model has a set of **UVs**. You will need to change the **active UV layer** of each mesh to **‘UVMap (atlas) / UVMap’** and apply the texture yourself. You will also need to erase all vertex colors, as they will still appear on the default material in the Unity project!
 
@@ -29,6 +29,8 @@ The easiest way to adjust the colors is to vertex paint rather than using a text
 > Press **Export FBX!** to export to Unity in one click.
 
 The Unity project has a prefab model, as well as two scenes for **PC** and **Quest&IOS**. All prefab changes go into changing the scene. Аlso includes a script **AnimatorWizard**, that allows you to customise facial expressions, avatar blend preferences, cloth/color customisation, eye/face tracking, etc. You can disable some features to save [VRChat parameters](https://creators.vrchat.com/avatars/animator-parameters/).<br/>
+
+**Special version.** The project also contains an alternative, non-optimized **special version** for those who want more content: round and square glasses, a spiked collar, a bow tie, a Panama, a cap and a cigarette, plus a shirt, per-item colour menus and extra body customization via AvatarLimbScaling. Expect **Poor** rating on PC and **Very poor** on Android / iOS (16 meshes, 16 materials). Use its own `avatar setup base (SV).prefab` prefab with the `av PC (SV).unity` / `av Quest & IOS (SV).unity` scenes; the assets that differ from the main variant are marked with the ` (SV)` suffix.<br/>
 
 The project also includes a [VRM file](vrcfox%20unity%20project%20(B&C)/Assets/VRM%20avatar/vrm%20file) and a pre-configured VRM scene. Refer to the [VRM setup guide](VRM-setup.md) for switching to VRM.
 ___
