@@ -32,6 +32,8 @@ The Unity project has a prefab model, as well as two scenes for **PC** and **Que
 
 **Special version.** The project also contains an alternative, non-optimized **special version** for those who want more content: round and square glasses, a spiked collar, a bow tie, a Panama, a cap and a cigarette, plus a shirt, per-item colour menus and extra body customization via AvatarLimbScaling. Expect **Poor** rating on PC and **Very poor** on Android / iOS (16 meshes, 16 materials). Use its own `avatar setup base (SV).prefab` prefab with the `av PC (SV).unity` / `av Quest & IOS (SV).unity` scenes; the assets that differ from the main variant are marked with the ` (SV)` suffix.<br/>
 
+**Garry's Mod version (early WIP).** The repository also contains a Garry's Mod port in the `vrcfox garry's mod project (B&C)` folder. It is barely working at the moment: only the bare character is present — there are no custom first-person hands and no facial expressions.<br/>
+
 The project also includes a [VRM file](vrcfox%20unity%20project%20(B&C)/Assets/VRM%20avatar/vrm%20file) and a pre-configured VRM scene. Refer to the [VRM setup guide](VRM-setup.md) for switching to VRM.
 ___
 
