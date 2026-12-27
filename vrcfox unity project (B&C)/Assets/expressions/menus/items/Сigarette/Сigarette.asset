@@ -14,6 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Parameters: {fileID: 11400000, guid: 9374e6a7b75036d4992a6afd14b9153a, type: 2}
   controls:
+  - name: Hand
+    icon: {fileID: 2800000, guid: 70532155452b91149bd82125c362ca6b, type: 3}
+    type: 102
+    parameter:
+      name: cigarette/position
+    value: 2
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Head
+    icon: {fileID: 2800000, guid: af1ba8919b0ccb94a99caf43ac36f97d, type: 3}
+    type: 102
+    parameter:
+      name: cigarette/position
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
   - name: "<b><color=orange>\u0421igarette"
     icon: {fileID: 2800000, guid: ab08515d2153a04458bdc47ff47e5cb5, type: 3}
     type: 102
