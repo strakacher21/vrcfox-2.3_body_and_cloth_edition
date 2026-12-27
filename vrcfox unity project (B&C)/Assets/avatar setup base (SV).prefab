@@ -61,6 +61,11 @@ MonoBehaviour:
   receiverType: 0
   parameter: contact/cigarette/recevier/hand.R
   minVelocity: 0.05
+  writeToMaterials: 0
+  writeToMaterialsContactTags: 0
+  separateShaderParameter: 
+  shaderTargetRenderers: []
+  advancedParameters: 0
 --- !u!1 &5809434879486144755
 GameObject:
   m_ObjectHideFlags: 0
@@ -122,6 +127,11 @@ MonoBehaviour:
   receiverType: 0
   parameter: contact/cigarette/recevier/head
   minVelocity: 0.05
+  writeToMaterials: 0
+  writeToMaterialsContactTags: 0
+  separateShaderParameter: 
+  shaderTargetRenderers: []
+  advancedParameters: 0
 --- !u!1 &6974705988007904448
 GameObject:
   m_ObjectHideFlags: 0
@@ -135,7 +145,7 @@ GameObject:
   - component: {fileID: 3522312049661199825}
   - component: {fileID: 2426585206583491368}
   m_Layer: 0
-  m_Name: avatar setup base
+  m_Name: avatar setup base (SV)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -363,7 +373,6 @@ MonoBehaviour:
   shapePreferenceTogglesPrefix: pref/toggle/
   FullFaceTrackingPrefix: v2/
   GestureExpressionsBlockParamNames:
-  - v2/ExpressionTrackingActive
   - FaceToggleActive
   - contact/confuse
   - AFK
@@ -389,7 +398,7 @@ MonoBehaviour:
   - worried
   - curious
   - down
-  createEyeTracking: 1
+  createEyeTracking: 0
   UseSameEyeAnimationsForBothEyes: 1
   maxEyeMotionValue: 0.5
   EyeLeftMask: {fileID: 31900000, guid: 66094741a9a9e9a4eb478890a4125eb4, type: 2}
@@ -409,44 +418,45 @@ MonoBehaviour:
   - AFK
   createFaceToggle: 1
   FaceToggleNames:
-  - {fileID: 7400000, guid: ef810f835f800f94f89d353e01e958e5, type: 2}
+  - {fileID: 7400000, guid: ebd710ec6bea4d839abd8571c885da89, type: 2}
   - {fileID: 7400000, guid: 7db624cd49a53ce42b649811820f16b2, type: 2}
-  - {fileID: 7400000, guid: b10a1adcc60648a4496108d39765c8cb, type: 2}
-  - {fileID: 7400000, guid: 5b0f9c1a332881044adff725fe6c92d0, type: 2}
-  - {fileID: 7400000, guid: 931149ca94d4b34409ba64b5f9903e1f, type: 2}
-  - {fileID: 7400000, guid: 88dd8bf9add08524b9109c0482e419a6, type: 2}
-  - {fileID: 7400000, guid: e4240226e2cf35a418c7dc8ceddaee0f, type: 2}
-  - {fileID: 7400000, guid: a7cd2e8a2c5a6e147ba868e61d42d815, type: 2}
-  - {fileID: 7400000, guid: 313930bddc325ee43af1db73fc21ed30, type: 2}
+  - {fileID: 7400000, guid: 26991d012ae2436882376bf42b6b0eb2, type: 2}
+  - {fileID: 7400000, guid: d26014e329774ef581abf1ea0e03dce3, type: 2}
+  - {fileID: 7400000, guid: 19972b6a7a7049bb8350016bb3c18d53, type: 2}
+  - {fileID: 7400000, guid: 379720c454f748b1a9c1f6e1d76784e0, type: 2}
+  - {fileID: 7400000, guid: 48555a03299a40fd8b48cfa749b079ee, type: 2}
+  - {fileID: 7400000, guid: ce6d1d7613fa4088b2b6d1e6afd02ee3, type: 2}
+  - {fileID: 7400000, guid: 10804bfc502a441a82b87f2002b7217e, type: 2}
   - {fileID: 7400000, guid: 8d72ac5c579ba5648afadb54f3dcae32, type: 2}
-  - {fileID: 7400000, guid: 2b54db7c8c17b654c81374cf6ff12c4a, type: 2}
-  - {fileID: 7400000, guid: 907992d65280309449a8c68bef1c6048, type: 2}
-  - {fileID: 7400000, guid: ab32a1c84d4602840947d76346f672a9, type: 2}
+  - {fileID: 7400000, guid: 1f4c90997a434443a08a85ab5e815503, type: 2}
+  - {fileID: 7400000, guid: 51aafbf51ba24b58abc8fdeac415af49, type: 2}
+  - {fileID: 7400000, guid: 214d2e8858e244dfb0c4e35a2f0cf2e0, type: 2}
   - {fileID: 7400000, guid: f333c9b8d311f3a498aae7cf9fe14ed3, type: 2}
-  - {fileID: 7400000, guid: 1a799838a1b9fba4da62d3395d150ad9, type: 2}
-  - {fileID: 7400000, guid: 0a22229d99203ae4ea8e368bd569ac24, type: 2}
+  - {fileID: 7400000, guid: fa35e88d214349d483c88849f92e8852, type: 2}
+  - {fileID: 7400000, guid: f8048ec72dfe4e508f7aab284ee45e1a, type: 2}
   - {fileID: 7400000, guid: 78d7285df74993845b3fb47e86b9d661, type: 2}
   - {fileID: 7400000, guid: fdc96a35b0881c44f83348539cfb33e0, type: 2}
-  - {fileID: 7400000, guid: f16f9f95768301e4e8c276609a01e7c6, type: 2}
+  - {fileID: 7400000, guid: 0b95e4f63d8b4229aefee1e0a87c9911, type: 2}
   - {fileID: 7400000, guid: 512bb6e0256de1f44b3ad5517070fc26, type: 2}
-  - {fileID: 7400000, guid: e2f310e99399b434c818462dc7113ea1, type: 2}
-  - {fileID: 7400000, guid: c825ed663e147b44f8c68ef9127db7c8, type: 2}
-  - {fileID: 7400000, guid: aa37d6dbb1ee5b647935a48914692993, type: 2}
-  - {fileID: 7400000, guid: 6fe664ae78a829f4d99113d02a9b68ec, type: 2}
+  - {fileID: 7400000, guid: 7dcd434d2de94c9c83598edddd0205aa, type: 2}
+  - {fileID: 7400000, guid: 9b46569e6a2b461fafc2ba3968b6acd1, type: 2}
+  - {fileID: 7400000, guid: 4d1a7c2c42994ce8bfd6bf6bbce17dd0, type: 2}
+  - {fileID: 7400000, guid: c3d6500dd5f04f8faad4c05ebbe36932, type: 2}
   - {fileID: 7400000, guid: 556118552aff07d4dbfa15a99dbdf1c0, type: 2}
   - {fileID: 7400000, guid: ec5e5c65d2a78154cafefd006441a6f5, type: 2}
-  - {fileID: 7400000, guid: 09be85ebfc99818449c0dee5caffdf03, type: 2}
-  - {fileID: 7400000, guid: d380c3162ad19df47825474409a07c70, type: 2}
-  - {fileID: 7400000, guid: 25fcf3ff133ce0f41bff010ba5724ad8, type: 2}
+  - {fileID: 7400000, guid: 2844742ed7ad459bbd66e94ce37e846e, type: 2}
+  - {fileID: 7400000, guid: aa9f25930aa248e8b59795c329d51625, type: 2}
+  - {fileID: 7400000, guid: 5ffadd5cc3774669a4494e2dc80e8f2f, type: 2}
   - {fileID: 7400000, guid: 56cd946f8ec8fa44eb9f642bd71aac84, type: 2}
-  - {fileID: 7400000, guid: 626626221926a20409990e29b2bb2ed7, type: 2}
-  - {fileID: 7400000, guid: ae739e0b97f9d194fa00375d541767ef, type: 2}
+  - {fileID: 7400000, guid: 12b204eea6a3492c8de53d011b26fb8f, type: 2}
+  - {fileID: 7400000, guid: 929d1ceb81c7456e8339afbc053c21e5, type: 2}
   FaceToggleBlockParamNames:
   - contact/confuse
   - AFK
-  createFaceTracking: 1
+  - UserFaceTracking
+  createFaceTracking: 0
   MirrorFTparams: 0
-  createFTLipSyncControl: 1
+  createFTLipSyncControl: 0
   lipSyncName: LipSyncTrackingActive
   FaceTrackingBlockParamNames:
   - AFK
@@ -545,7 +555,7 @@ MonoBehaviour:
   - {fileID: 7400000, guid: 765fab113d808df408235148c1065b49, type: 2}
   - {fileID: 7400000, guid: 28091d423eadb704ea68369fbd26bece, type: 2}
   - {fileID: 7400000, guid: be5b7ddc53f49774287ff1efea42fcf2, type: 2}
-  createOSCsmooth: 1
+  createOSCsmooth: 0
   localSmoothness: 0.1
   remoteSmoothness: 0.7
   createShapePreferences: 1
@@ -1592,7 +1602,7 @@ MonoBehaviour:
   ViewPosition: {x: 0, y: 1.62, z: 0.04}
   Animations: 0
   ScaleIPD: 1
-  lipSync: 3
+  lipSync: 5
   lipSyncJawBone: {fileID: 0}
   lipSyncJawClosed: {x: 0, y: 0, z: 0, w: 1}
   lipSyncJawOpen: {x: 0, y: 0, z: 0, w: 1}
@@ -1627,6 +1637,7 @@ MonoBehaviour:
     eyeMovement:
       confidence: 1
       excitement: 1
+    eyeGazeMode: 2
     leftEye: {fileID: 2656543864982275104}
     rightEye: {fileID: 2694125152996518158}
     eyesLookingStraight:
@@ -1649,7 +1660,7 @@ MonoBehaviour:
       linked: 1
       left: {x: 0, y: 0.104528464, z: 0, w: 0.9945219}
       right: {x: 0, y: 0.104528464, z: 0, w: 0.9945219}
-    eyelidType: 2
+    eyelidType: 3
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
     lowerLeftEyelid: {fileID: 0}
@@ -1691,7 +1702,7 @@ MonoBehaviour:
         left: {x: 0, y: 0, z: 0, w: 0}
         right: {x: 0, y: 0, z: 0, w: 0}
     eyelidsSkinnedMesh: {fileID: 1422257553560203677}
-    eyelidsBlendshapes: 000000000100000002000000
+    eyelidsBlendshapes: 
   customizeAnimationLayers: 1
   baseAnimationLayers:
   - isEnabled: 0
@@ -2092,6 +2103,254 @@ MonoBehaviour:
     height: 0.00033983012
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
+  enableFaceTracking: 1
+  useAllTrackingKeys: 1
+  faceTrackingMeshes:
+  - {fileID: 1422257553560203677}
+  faceTrackingBlendshapesSetList:
+  - setName: Full Face Tracking
+    setWeight: 1
+    faceTrackingBlendshapeNames:
+    - 
+    - 
+    - eye/state/up
+    - eye/state/down
+    - 
+    - 
+    - eye/state/up
+    - eye/state/down
+    - v2/EyeClosedRight
+    - v2/EyeClosedLeft
+    - 
+    - 
+    - 
+    - 
+    - v2/EyeSquintRight
+    - v2/EyeSquintLeft
+    - v2/EyeWideRight
+    - v2/EyeWideLeft
+    - 
+    - 
+    - v2/BrowLowererRight
+    - v2/BrowLowererLeft
+    - 
+    - 
+    - v2/BrowOuterUpRight
+    - v2/BrowOuterUpLeft
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - v2/CheekPuffRight
+    - v2/CheekPuffLeft
+    - v2/CheekSuckRight
+    - v2/CheekSuckLeft
+    - v2/JawOpen
+    - v2/JawRight
+    - v2/JawLeft
+    - v2/JawForward
+    - v2/JawBackward
+    - 
+    - 
+    - v2/MouthClosed
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - v2/LipFunnelUpperRight
+    - v2/LipFunnelUpperLeft
+    - v2/LipFunnelLowerRight
+    - v2/LipFunnelLowerLeft
+    - 
+    - v2/LipPuckerUpperLeft
+    - 
+    - v2/LipPuckerLowerLeft
+    - v2/MouthUpperUpRight
+    - v2/MouthUpperUpLeft
+    - 
+    - 
+    - v2/NoseSneerRight
+    - v2/NoseSneerLeft
+    - v2/MouthLowerDownRight
+    - v2/MouthLowerDownLeft
+    - 
+    - 
+    - 
+    - 
+    - v2/MouthCornerPullRight
+    - v2/MouthCornerPullLeft
+    - 
+    - 
+    - v2/MouthFrownRight
+    - v2/MouthFrownLeft
+    - v2/MouthStretchRight
+    - v2/MouthStretchLeft
+    - 
+    - 
+    - v2/MouthRaiserUpper
+    - v2/MouthRaiserLower
+    - 
+    - 
+    - 
+    - 
+    - v2/TongueOut
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    faceTrackingBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 0.25
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    visemeBlendshapeNames:
+    - viseme/sil
+    - viseme/PP
+    - viseme/FF
+    - viseme/TH
+    - viseme/DD
+    - viseme/kk
+    - viseme/CH
+    - viseme/CH
+    - viseme/nn
+    - viseme/RR
+    - viseme/aa
+    - viseme/E
+    - viseme/I
+    - viseme/O
+    - viseme/U
+    visemeBlendshapeMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+  faceTrackingParameterBehaviors: []
+  visemeDampenMode: 0
+  visemeDampenAmount: 0.25
 --- !u!114 &7737872136624440742
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2710,6 +2969,11 @@ MonoBehaviour:
   receiverType: 0
   parameter: contact/confuse
   minVelocity: 0.05
+  writeToMaterials: 0
+  writeToMaterialsContactTags: 0
+  separateShaderParameter: 
+  shaderTargetRenderers: []
+  advancedParameters: 0
 --- !u!4 &4405562359383961109 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4052909026358133466, guid: 239d4f0952e64a8dbfa63c64dbd2f831,
@@ -7748,6 +8012,7 @@ MonoBehaviour:
   IsActive: 1
   GlobalWeight: 1
   TargetTransform: {fileID: 0}
+  SmoothingFactor: 0
   SolveInLocalSpace: 0
   FreezeToWorld: 0
   RebakeOffsetsWhenUnfrozen: 0

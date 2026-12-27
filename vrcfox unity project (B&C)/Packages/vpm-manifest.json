@@ -27,11 +27,11 @@
     "vrchat.blackstartx.gesture-manager": {
       "version": "3.9.9"
     },
-    "nadena.dev.ndmf": {
-      "version": "1.15.3"
-    },
     "nadena.dev.modular-avatar": {
-      "version": "1.19.5"
+      "version": "1.20.2"
+    },
+    "nadena.dev.ndmf": {
+      "version": "1.15.4"
     }
   },
   "locked": {
@@ -82,13 +82,8 @@
     "com.nanochip.avatarlimbscaling": {
       "version": "1.2.0",
       "dependencies": {
-        "com.vrchat.avatars": "^3.x.x",
-        "com.vrcfury.vrcfury": ">=1.1127.0"
+        "com.vrchat.avatars": "^3.x.x"
       }
-    },
-    "com.vrcfury.vrcfury": {
-      "version": "1.1564.0",
-      "dependencies": {}
     },
     "vrchat.blackstartx.gesture-manager": {
       "version": "3.9.9",
@@ -96,15 +91,15 @@
         "com.vrchat.avatars": ">=3.10.4 < 3.11.X"
       }
     },
-    "nadena.dev.ndmf": {
-      "version": "1.15.3",
-      "dependencies": {}
-    },
     "nadena.dev.modular-avatar": {
-      "version": "1.19.5",
+      "version": "1.20.2",
       "dependencies": {
         "nadena.dev.ndmf": ">=1.15.0-beta.1 <2.0.0-a"
       }
+    },
+    "nadena.dev.ndmf": {
+      "version": "1.15.4",
+      "dependencies": {}
     }
   }
 }
